@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 from dotenv import load_dotenv
 from tools import (
     llm_call,
